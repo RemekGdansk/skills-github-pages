@@ -1,4 +1,9 @@
 ---
-title: Welcome to my blog
+title: Example Title
 ---
 
+# Main page
+
+## Subsection
+
+Some content
